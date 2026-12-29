@@ -1,6 +1,4 @@
-<p align="center"><a href="https://www.alanyurisevic.dev"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/banner-small-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.svg"><source media="(max-width: 700px)" srcset="assets/banner-small.svg"><img src="assets/banner.svg" width="100%" alt="Alan Yurisevic. Drupal, WordPress and Webflow."></picture></a></p>
-
-<p align="center">Front-end developer with 15+ years building accessible, responsive websites.</p>
+<p align="center"><a href="https://www.alanyurisevic.dev"><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/banner-small-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.svg"><source media="(max-width: 700px)" srcset="assets/banner-small.svg"><img src="assets/banner.svg" width="100%" alt="Alan Yurisevic. Drupal, WordPress, Webflow and JS frameworks."></picture></a></p>
 
 <p align="center">
   <a href="https://www.alanyurisevic.dev">alanyurisevic.dev</a> ·

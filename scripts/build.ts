@@ -52,14 +52,14 @@ let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647
 // textRight, textTop, textBottom: the box kept clear of stars
 const stars = (w: number, h: number, n: number, [r, t, b]: number[]) => Array.from({ length: n }, () => [Math.floor(rnd() * w / 6) * 6, Math.floor(rnd() * h / 6) * 6])
   .filter(([x, y]) => x > r || y < t || y > b).map(([x, y]) => `<rect x="${x}" y="${y}" width="3" height="3"/>`).join('')
-const tools = 'Drupal, WordPress and Webflow'
+const tools = 'Drupal, WordPress, Webflow and JS frameworks'
 const banner = (w: number, h: number, body: string, sky: string, still: boolean) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="Alan Yurisevic. ${tools}."><style>${face}${still ? '' : turn}</style><clipPath id="r"><rect width="${w}" height="${h}" rx="18"/></clipPath><g clip-path="url(#r)"><rect width="${w}" height="${h}" fill="${C.back}"/><g fill="${C.star}">${sky}</g>${body}</g></svg>`
-const wideSky = stars(1200, 340, 60, [830, 90, 260]), smallSky = stars(700, 420, 44, [470, 60, 380])
+const wideSky = stars(1200, 340, 60, [830, 90, 260]), smallSky = stars(700, 420, 44, [470, 60, 408])
 // the README serves the -still pair to anyone who asks for reduced motion
 for (const still of [false, true]) {
   const end = still ? '-still' : ''
   await save('banner' + end, banner(1200, 340, `${earth(846, 26, 288, still)}<text x="56" y="184" font-size="104" font-weight="500" letter-spacing="-5" fill="${C.ink}">Alan Yurisevic</text><text x="60" y="240" font-size="30" fill="${C.grey}">${tools}</text>`, wideSky, still))
-  await save('banner-small' + end, banner(700, 420, `${earth(456, 54, 336, still)}<text font-size="90" font-weight="500" letter-spacing="-4.3" fill="${C.ink}"><tspan x="36" y="150">Alan</tspan><tspan x="36" y="238">Yurisevic</tspan></text><text font-size="32" fill="${C.ink}"><tspan x="39" y="314">Drupal, WordPress</tspan><tspan x="39" y="354">and Webflow</tspan></text>`, smallSky, still))
+  await save('banner-small' + end, banner(700, 420, `${earth(456, 54, 336, still)}<text font-size="90" font-weight="500" letter-spacing="-4.3" fill="${C.ink}"><tspan x="36" y="136">Alan</tspan><tspan x="36" y="224">Yurisevic</tspan></text><text font-size="32" fill="${C.ink}"><tspan x="39" y="296">Drupal, WordPress,</tspan><tspan x="39" y="336">Webflow and</tspan><tspan x="39" y="376">JS frameworks</tspan></text>`, smallSky, still))
 }
 
 // ---- tiles: a picture over a name, with a larger-type version for phones
