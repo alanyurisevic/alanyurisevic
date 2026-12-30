@@ -74,6 +74,6 @@ const tile = async (id: string, title: string, line: string, art: string) => {
   }
 }
 await tile('globe-journey', 'Globe Journey', 'A scroll-driven 3D Earth', image(await pic('media/globe-1.webp', '2304:1152:0:120')))
-await tile('pixel-portfolio', 'Pixel Portfolio', 'Pixel art, drawn entirely in code', image(await pic('media/quest.webp', '2160:1080:680:180')))
+await tile('art-journal', 'Art Journal', 'A 3D watercolor book you can add to', image(await pic('media/journal-2.webp', '2160:1080:0:80')))
 await tile('group-vote', 'Group Vote', 'Vote together from any phone', image(await pic('media/vote.webp', '1656:828:324:170')))
 await tile('portfolio', 'Portfolio', 'React, TypeScript, Vite and GSAP', image(await pic('experience.png', '1200:600:0:0', import.meta.dir)))
